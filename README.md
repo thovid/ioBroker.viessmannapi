@@ -3,6 +3,8 @@
 
 ![Logo](admin/viessmannapi.png)
 
+**PLEASE NOTE: DEVELOPMENT IS STOPPED, THERE ARE PLENTY ALTERNATIVES ON GITHUB**
+
 # ioBroker.viessmannapi
  =================
  
